@@ -51,6 +51,9 @@
 * [Product Number OCR](https://tomayac.github.io/blogccasion-demos/built-in-ai-product-number-ocr/) - Extracts product numbers directly from photos on-device using the multimodal Prompt API. [As of: 2026.06]
 * [Read-Duck](https://github.com/jonny030/Read-Duck) - A browser extension for bilingual reading, local translation, and on-device AI summarization designed for both Google Chrome and Microsoft Edge. [As of: 2026.09]
 * [code.soubiran.dev](https://github.com/Barbapapazes/code.soubiran.dev) - A web tool for creating and sharing syntax-highlighted code images that integrates in-browser AI (`@browser-ai/core`) and an MCP server. [As of: 2026.09]
+* [CSV.it](https://csv.it.com/) - A web utility that turns unstructured raw text into structured CSV tables on-device using the Prompt API (`window.LanguageModel`) and JSON Schema `responseConstraint`. [As of: 2026.10]
+* [Japan Digital Agency — Administrative Procedures MCP](https://github.com/digital-go-jp/administrative-procedures-mcp) - A proof-of-concept by Japan's Digital Agency pairing the Model Context Protocol (MCP) with the Prompt API (`window.LanguageModel`) to run natural-language queries and interactive chart rendering over ~75,000 public administrative records locally in the browser. [As of: 2026.10]
+* [Building Interfaces That Understand What We Want to Do](https://agustinbarrientos.com/writing/senior-eye/interfaces-that-understand-what-we-want) - Three live interactive demos by Agustin Barrientos showcasing the Decisions API (`window.DecisionModel`) for intent-driven UIs—a voice/text castle guard NPC minigame, a pre-send sensitive chat warning, and contextual quick actions on selected text (runs locally in the browser with the experimental `#decisions-api` flag, with automatic cloud fallback). [As of: 2026.11]
 
 
 ## Developer Tools
@@ -65,6 +68,7 @@
 * [Prompt API Observability & Telemetry](https://github.com/rakutenanalytics/web-ai-demos/) - A proof-of-concept by Rakuten Analytics demonstrating how to instrument `window.LanguageModel` (Prompt API) to emit OpenInference spans and stream traces to OTLP backends like Langfuse or LangSmith. [As of: 2026.08]
 * [Browser AI Toolkit](https://github.com/JaxNext/browser-ai-toolkit) - A unified toolkit wrapping browser built-in AI APIs including the Prompt, Translator, Writer, and Summarizer APIs. [As of: 2026.06]
 * [Spectacular SvelteKit Template](https://github.com/xmlking/spectacular) - A full-stack Turborepo and SvelteKit starter template featuring built-in AI components (Summarizer, Proofreader, and Prompt APIs). [As of: 2026.07]
+* [Shaka Player](https://github.com/shaka-project/shaka-player) - Open-source DASH and HLS JavaScript media player (v5.0+) that natively integrates `window.Translator` alongside local speech recognition (`processLocally: true`) for zero-cost, on-device WebVTT/TTML subtitle translation. [As of: 2026.10]
 
 
 ## Media: Presentations, Videos & Blogs
@@ -90,6 +94,8 @@
 * [2026.06] [Chrome Built-in AIとWASMでブラウザ完結のAITuberチャットアプリを作った](https://zenn.dev/shinshin86/articles/ef4b5e50ecac42) - an article detailing how Yuki Shindo built an AITuber chat app using built-in AI and Wasm for voice generation. [As of: 2026.06]
 * [2026.06] [Chromeの組み込みAIに画面共有してデスクワークを実況させる](https://qiita.com/shichi343/items/27c5a04cdaeb19a0d071) - An article by Shichi from Brainpad detailing how they built a live narrator for screencasting using built-in AI. [As of: 2026.06]
 * [2026.06] [Build new features using built-in AI in Chrome](https://developer.chrome.com/blog/build-new-features-using-built-in-ai-in-chrome-io2026?hl=en) - A write-up of the talk given at Google I/O 2026 by Thomas Steiner on built-in AI APIs. [As of: 2026.06]
+* [2026.10] [行政手続等調査データ（約75,000件）をMCPで自然言語分析可能に / Enabling Natural-Language Analysis of ~75,000 Administrative Procedure Records with MCP](https://digital-gov.note.jp/n/n56aaf580bfb6) - A technical write-up by Japan's Digital Agency detailing their MCP server architecture and how Built-in AI (`window.LanguageModel`) enables keyless, local browser evaluation of natural-language data queries. [As of: 2026.10]
+* [2026.11] [Building Interfaces That Understand What We Want to Do](https://agustinbarrientos.com/writing/senior-eye/interfaces-that-understand-what-we-want) - Deep-dive article, live interactive demos, and reproducible benchmarks by Agustin Barrientos on building intent-driven interfaces with the Decisions API (`window.DecisionModel`), comparing on-device browser execution against cloud models. [As of: 2026.11]
 
 
 ---
