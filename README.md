@@ -54,6 +54,7 @@
 * [CSV.it](https://csv.it.com/) - A web utility that turns unstructured raw text into structured CSV tables on-device using the Prompt API (`window.LanguageModel`) and JSON Schema `responseConstraint`. [As of: 2026.10]
 * [Japan Digital Agency — Administrative Procedures MCP](https://github.com/digital-go-jp/administrative-procedures-mcp) - A proof-of-concept by Japan's Digital Agency pairing the Model Context Protocol (MCP) with the Prompt API (`window.LanguageModel`) to run natural-language queries and interactive chart rendering over ~75,000 public administrative records locally in the browser. [As of: 2026.10]
 * [Building Interfaces That Understand What We Want to Do](https://agustinbarrientos.com/writing/senior-eye/interfaces-that-understand-what-we-want) - Three live interactive demos by Agustin Barrientos showcasing the Decisions API (`window.DecisionModel`) for intent-driven UIs—a voice/text castle guard NPC minigame, a pre-send sensitive chat warning, and contextual quick actions on selected text (runs locally in the browser with the experimental `#decisions-api` flag, with automatic cloud fallback). [As of: 2026.11]
+* [Subtitle Translator](https://chromewebstore.google.com/detail/floomboamhlmkalghefpabefhciknllf) - A browser extension that translates words and phrases in video subtitles on hover using the Translator API (`window.Translator`) on-device, with vocabulary saving and flashcard export. [As of: 2026.12]
 
 
 ## Developer Tools
